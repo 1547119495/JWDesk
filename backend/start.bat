@@ -1,0 +1,1 @@
+uvicorn main:app --host 192.168.0.196 --port 8000
